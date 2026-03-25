@@ -1,0 +1,33 @@
+.about-container {
+  position: relative;
+  background-size: cover;
+  background-position: center;
+  padding: 50px;
+  height: 100vh;
+  overflow-y: auto;
+}
+
+/* This class is preserved exactly as it was. */
+.top-right-image {
+  position: absolute;
+  top: 20px;
+  right: 20px;
+  width: 100px;
+  height: auto;
+  z-index: 10;
+}
+
+/* This is the class where the fix is applied. */
+.overlay-content {
+  position: relative;
+  background-color: rgba(0, 0, 0, 0.5); /* 50% opacity */
+  
+  /* --- THIS IS THE ONLY CHANGE --- */
+  /* Replaces "padding: 40px;" to add 120px of space only at the top. */
+  /* Format: top, horizontal (left/right), bottom */
+  padding: 120px 40px 40px; 
+
+  margin: 50px;
+  border-radius: 15px;
+  z-index: 5;
+}

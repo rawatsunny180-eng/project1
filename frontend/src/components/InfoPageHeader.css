@@ -1,0 +1,40 @@
+.info-header {
+position: absolute;
+top: 0;
+left: 0;
+width: 100%;
+display: flex;
+justify-content: space-between;
+align-items: center;
+padding: 15px 30px;
+background-color: rgba(0, 0, 0, 0.4);
+box-sizing: border-box;
+z-index: 20;
+}
+.info-header-left {
+display: flex;
+align-items: center;
+/* Removed 'gap' property as there's only one item now */
+}
+/* The .info-header-logo class is no longer needed, so it has been deleted. */
+.info-header-name {
+font-size: 1.5rem;
+font-weight: bold;
+color: white;
+}
+.info-header-right {
+display: flex;
+}
+.info-header-home-button {
+background-color: #28a745;
+color: white;
+padding: 8px 20px;
+border-radius: 5px;
+text-decoration: none;
+font-weight: bold;
+transition: background-color 0.3s ease;
+}
+.info-header-home-button:hover {
+background-color: #218838;
+color: white;
+}

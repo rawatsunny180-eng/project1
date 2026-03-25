@@ -1,0 +1,226 @@
+/* === Styles for the Modern Homepage === */
+
+.home-page-container {
+  font-family: 'Manrope', 'Noto Sans', sans-serif;
+  background-color: #f7f9f8;
+  color: #2b3a32;
+}
+
+/* --- Header --- */
+.home-header {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  padding: 1rem 2.5rem;
+}
+
+.logo-image {
+  height: 2rem;
+  width: auto;
+}
+
+.home-header h2 {
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: #0e1a13;
+  margin: 0;
+}
+
+.home-divider {
+  border: 0;
+  border-top: 1px solid #e8f2ec;
+  margin: 0;
+}
+
+/* --- Hero Section (Welcome Box) --- */
+.hero-section {
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 5rem 1.5rem;
+  text-align: center;
+  overflow: hidden;
+}
+
+.hero-section::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-image: var(--bg-logo-url);
+  background-size: contain;
+  background-position: center;
+  background-repeat: no-repeat;
+  opacity: 0.08;
+  z-index: 1;
+}
+
+/* --- UPDATED HERO BOX --- */
+.hero-box {
+  position: relative;
+  z-index: 2;
+  background-color: rgba(255, 255, 255, 0.85);
+  backdrop-filter: blur(10px);
+  padding: 3.5rem; /* UPDATED: Increased padding from 2.5rem to give more space inside */
+  border-radius: 1rem;
+  border: 1px solid rgba(232, 242, 236, 0.7);
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.07);
+  max-width: 600px; /* UPDATED: Increased max-width from 500px to make the box wider */
+}
+
+
+.hero-box h1 {
+  font-size: 2rem;
+  font-weight: 800;
+  margin-top: 0;
+  margin-bottom: 1.5rem;
+}
+
+.hero-box h3 {
+  font-size: 1.125rem;
+  font-weight: 700;
+  margin-top: 1.5rem;
+  margin-bottom: 0.5rem;
+}
+
+/* --- UPDATED HERO BUTTONS --- */
+.hero-button {
+  display: inline-block;
+  text-decoration: none;
+  white-space: nowrap; /* <-- ADDED: This is the key property to prevent text wrapping. */
+  padding: 0.65rem 1.5rem; /* UPDATED: Decreased vertical padding to make the button shorter */
+  margin-top: 0.5rem;
+  border-radius: 9999px;
+  background-color: #38e078;
+  color: #0e1a13;
+  font-size: 0.7rem; /* UPDATED: Slightly smaller font size */
+  font-weight: 700;
+  border: none;
+  cursor: pointer;
+  transition: background-color 0.2s ease-in-out;
+}
+
+
+.hero-button:hover {
+  background-color: #2acf68;
+}
+
+.hero-login-link {
+  display: block;
+  margin-top: 2rem;
+  color: #51946b;
+  text-decoration: underline;
+  cursor: pointer;
+}
+
+/* --- Features Section --- */
+.features-section {
+  padding: 4rem 2.5rem;
+}
+
+.section-title {
+  font-size: 2.5rem;
+  font-weight: 800;
+  margin-top: 0;
+  margin-bottom: 0.5rem;
+}
+
+.section-subtitle {
+  font-size: 1.125rem;
+  max-width: 600px;
+  line-height: 1.6;
+  margin-bottom: 3rem;
+}
+
+.features-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 1.5rem;
+}
+
+.feature-card {
+  background-color: #fff;
+  border: 1px solid #e8f2ec;
+  border-radius: 0.75rem;
+  padding: 1.5rem;
+  transition: transform 0.2s ease-in-out, box-shadow 0.2s ease-in-out;
+}
+
+.feature-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 24px rgba(220, 220, 220, 0.5);
+}
+
+.feature-icon {
+  width: 2.5rem;
+  height: 2.5rem;
+  color: #2b3a32;
+  margin-bottom: 1rem;
+}
+
+.feature-card h3 {
+  font-size: 1.25rem;
+  font-weight: 700;
+  margin-top: 0;
+  margin-bottom: 0.5rem;
+}
+
+.feature-card p {
+  line-height: 1.6;
+  margin: 0;
+  color: #5f7368;
+}
+
+
+/* --- Footer --- */
+.home-footer {
+  background-color: #f8fbfa;
+  border-top: 1px solid #e8f2ec;
+  padding: 3rem 2.5rem;
+  text-align: center;
+}
+
+.footer-links {
+  display: flex;
+  justify-content: center;
+  gap: 2rem;
+  margin-bottom: 1.5rem;
+  flex-wrap: wrap;
+}
+
+.footer-links a {
+  color: #5f7368;
+  text-decoration: none;
+  font-weight: 500;
+  transition: color 0.2s;
+}
+
+.footer-links a:hover {
+  color: #0e1a13;
+}
+
+.footer-social {
+  display: flex;
+  justify-content: center;
+  gap: 1.5rem;
+  margin-bottom: 1.5rem;
+}
+
+.footer-social a svg {
+  width: 1.5rem;
+  height: 1.5rem;
+  color: #7d8c84;
+  transition: color 0.2s;
+}
+
+.footer-social a:hover svg {
+  color: #0e1a13;
+}
+
+.footer-copyright {
+  color: #7d8c84;
+  font-size: 0.875rem;
+}

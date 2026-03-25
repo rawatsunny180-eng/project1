@@ -1,0 +1,186 @@
+/* Shared styling for Farmer Profile and Company Dashboard */
+
+.dashboard-page {
+  font-family: 'Manrope', 'Noto Sans', sans-serif;
+  background-color: #f8fbfa;
+  min-height: 100vh;
+}
+
+.dashboard-container {
+  max-width: 1024px;
+  margin: 0 auto;
+  padding: 2rem;
+}
+
+/* Reusing header styles from LoginPage.css but they are here for completeness */
+.auth-header {
+  background-color: #ffffff;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  white-space: nowrap;
+  border-bottom: 1px solid #e8f2ec;
+  padding: 0.75rem 2.5rem;
+}
+.auth-header-logo {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  color: #0e1a13;
+  text-decoration: none;
+}
+.auth-header-logo h2 {
+  font-size: 1.125rem;
+  font-weight: 700;
+}
+.dashboard-logout-button {
+  display: flex;
+  height: 2.5rem;
+  min-width: 84px;
+  cursor: pointer;
+  align-items: center;
+  justify-content: center;
+  border-radius: 9999px;
+  padding: 0 1.5rem;
+  background-color: #fdecec;
+  color: #dc3545;
+  font-size: 0.875rem;
+  font-weight: 700;
+  text-decoration: none;
+  border: none;
+  transition: background-color 0.2s;
+}
+.dashboard-logout-button:hover {
+  background-color: #fbdada;
+}
+
+/* Form container for adding/searching crops */
+.dashboard-form-container {
+  background-color: #ffffff;
+  padding: 1.5rem;
+  border-radius: 0.75rem;
+  border: 1px solid #e8f2ec;
+  margin-bottom: 2rem;
+}
+
+.dashboard-form-container h3 {
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: #0e1a13;
+  margin-top: 0;
+  margin-bottom: 1rem;
+}
+
+.dashboard-form-row {
+  display: flex;
+  gap: 1rem;
+  align-items: flex-end;
+}
+
+/* Reusing input styles */
+.auth-input {
+  width: 100%;
+  resize: none;
+  border-radius: 0.75rem;
+  color: #0e1a13;
+  background-color: #f8fbfa;
+  border: 1px solid #d1e6d9;
+  height: 3rem;
+  padding: 1rem;
+  font-size: 1rem;
+  font-weight: 400;
+  box-sizing: border-box;
+  transition: box-shadow 0.2s;
+}
+.auth-input:focus {
+  outline: none;
+  border-color: #d1e6d9;
+  box-shadow: 0 0 0 3px rgba(56, 224, 120, 0.4);
+}
+
+.dashboard-form-row .auth-input {
+  flex: 1;
+}
+
+.dashboard-form-button {
+  display: flex;
+  height: 3rem;
+  cursor: pointer;
+  align-items: center;
+  justify-content: center;
+  border-radius: 0.75rem;
+  padding: 0 1.5rem;
+  background-color: #38e078;
+  color: #0e1a13;
+  font-size: 0.875rem;
+  font-weight: 700;
+  border: none;
+  transition: background-color 0.2s;
+}
+.dashboard-form-button:hover {
+  background-color: #2acf68;
+}
+
+
+/* Crop List Styles */
+.dashboard-list-header {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #0e1a13;
+  margin-bottom: 1rem;
+}
+
+.dashboard-list {
+  list-style: none;
+  padding: 0;
+}
+
+.dashboard-list-item {
+  background-color: #ffffff;
+  border: 1px solid #e8f2ec;
+  border-radius: 0.75rem;
+  padding: 1.5rem;
+  margin-bottom: 1rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  transition: box-shadow 0.2s;
+}
+
+.dashboard-list-item:hover {
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+}
+
+.crop-info .crop-name {
+  font-size: 1.125rem;
+  font-weight: 700;
+  color: #0e1a13;
+}
+
+.crop-info .crop-details {
+  font-size: 1rem;
+  color: #51946b;
+  margin: 0.25rem 0;
+}
+
+.crop-info .farmer-details {
+  font-size: 0.875rem;
+  color: #7d8c84;
+}
+
+.crop-status {
+  padding: 0.25rem 0.75rem;
+  border-radius: 9999px;
+  font-size: 0.875rem;
+  font-weight: 700;
+}
+
+.status-on-sale {
+  background-color: #e8f2ec;
+  color: #51946b;
+}
+
+.status-sold {
+  background-color: #fdecec;
+  color: #dc3545;
+}

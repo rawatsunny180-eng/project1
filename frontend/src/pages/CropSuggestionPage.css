@@ -1,0 +1,108 @@
+/* Styles for the container and the form on the AI suggestion page */
+
+.suggestion-container {
+  padding-top: 80px; /* Creates space for the header at the top */
+  background-color: #f4f4f4; /* A light grey background for the whole page */
+  min-height: 100vh;
+  font-family: sans-serif;
+}
+
+.suggestion-content {
+  max-width: 800px;
+  margin: 0 auto; /* Centers the white box */
+  padding: 2rem;
+  background: white;
+  border-radius: 10px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+.suggestion-content h1 {
+  text-align: center;
+  color: #2c5e3f; /* Dark green text */
+}
+
+.suggestion-content p {
+  text-align: center;
+  color: #555;
+  margin-bottom: 2rem;
+}
+
+.suggestion-form {
+  display: grid;
+  grid-template-columns: 1fr 1fr; /* Creates a two-column layout for the form */
+  gap: 1.5rem;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+}
+
+.form-group label {
+  margin-bottom: 0.5rem;
+  font-weight: bold;
+  color: #333;
+}
+
+.form-group input,
+.form-group select {
+  padding: 10px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+  font-size: 1rem;
+}
+
+.submit-btn {
+  grid-column: 1 / -1; /* Makes the button span both columns */
+  padding: 12px;
+  background-color: #28a745; /* Your app's theme green */
+  color: white;
+  border: none;
+  border-radius: 5px;
+  font-size: 1.1rem;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.submit-btn:disabled {
+  background-color: #999;
+  cursor: not-allowed;
+}
+
+.submit-btn:hover:not(:disabled) {
+  background-color: #218838;
+}
+
+.results-section {
+  margin-top: 2rem;
+}
+
+.recommendation-card {
+  background: #e9f5ec; /* Light green background for result cards */
+  border-left: 5px solid #28a745;
+  padding: 1rem;
+  margin-bottom: 1rem;
+  border-radius: 5px;
+}
+
+.recommendation-card h3 {
+  margin-top: 0;
+  color: #2c5e3f;
+}
+
+/* A simple spinning loader animation */
+.loader {
+  border: 5px solid #f3f3f3;
+  border-top: 5px solid #28a745;
+  border-radius: 50%;
+  width: 40px;
+  height: 40px;
+  animation: spin 1s linear infinite;
+  margin: 20px auto;
+}
+
+@keyframes spin {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
